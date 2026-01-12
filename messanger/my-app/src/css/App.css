@@ -1,0 +1,48 @@
+.App {
+  text-align: center;
+  background-color: #fff5f7; 
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.App-logo {
+  height: 120px;
+  pointer-events: none;
+  opacity: 0.9;
+  filter: hue-rotate(300deg); 
+}
+
+.App-header {
+  background-color: #ffe4ec; 
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: #5a003a; 
+  border: 1px solid #ffc2d6;
+  border-radius: 6px;
+}
+
+.App-link {
+  color: #d63384; 
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.App-link:hover {
+  color: #a61e4d; 
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

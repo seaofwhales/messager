@@ -1,0 +1,73 @@
+#chat {
+  height: 100vh;
+  background-color: #fff5f7; 
+}
+
+body {
+  height: 100vh;
+  background-color: #fff5f7;
+}
+
+.chat-area {
+  height: 75vh;
+  background-color: #ffe4ec; 
+  border: 1px solid #ffc2d6;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+#lista-conversas {
+  height: 70vh;
+  background-color: #ffe4ec;
+  border: 1px solid #ffc2d6;
+  border-radius: 6px;
+}
+
+#icons {
+  cursor: pointer;
+  color: #c2255c; 
+}
+
+.msg-recebida {
+  background: #fcc2d7; 
+  color: #5a003a;
+  max-width: 50%;
+  border-radius: 6px;
+  border: 1px solid #f8a8c5;
+}
+
+.msg-enviada {
+  background: #f8a8c5; 
+  color: #5a003a;
+  max-width: 50%;
+  border-radius: 6px;
+  border: 1px solid #f092b6;
+}
+
+.status-ok {
+  color: #d63384; 
+  font-weight: 600;
+}
+
+.selected {
+  background: #fcc2d7; 
+}
+
+.list-group-item {
+  cursor: pointer;
+  background-color: #fff5f7; 
+  border: 1px solid #ffc2d6;
+}
+
+.list-group-item.selected:hover {
+  background: #fcc2d7;
+}
+
+.list-group-item:hover {
+  background: #ffe4ec; 
+}
+
+.row {
+  margin: 8px 0;
+}
+
